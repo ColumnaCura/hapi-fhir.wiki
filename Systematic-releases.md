@@ -6,3 +6,5 @@ To create systematic release based on official Hapi FHIR release:
 * Have some other Systematic user review pull request to release branch on ColumnaCura/hapi-fhir 
 * Create pull request from fix branch to master in jamesagnew/hapi-fhir and wait until this has been merged
 * Merge pull request to release branch on ColumnaCura/hapi-fhir
+* Check out release branch on your repo and pull from ColumnaCura/hapi-fhir
+* Build relevant components with Maven install and upload them to http://nexus/content/repositories/cura-releases/com/systematic/cura/hapifhir/. Name version and jars like 3.7.0-sse1.
