@@ -17,4 +17,4 @@ To create systematic release based on official Hapi FHIR release:
 in `<distributionManagement>` tag
 * Run mvn install
 * Run mvn deploy Upload build artifacts to http://nexus/content/repositories/CURA_3RD_PARTY/)
-* Create a new tagfor released version
+* Create a new tag for released version
