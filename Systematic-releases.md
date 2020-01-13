@@ -9,5 +9,12 @@ To create systematic release based on official Hapi FHIR release:
 * Check out release branch on your repo and pull from ColumnaCura/hapi-fhir
 * Update version in all pom.xml to e.g. 3.7.0-sse1-SNAPSHOT (replace Hapi FHIR version and bump sse number for each release)
 * Ignore the test ca.uhn.fhir.util.VersionEnumTest#testCurrentVersionExists
-* Run maven release:prepare
-* Upload build artifacts to http://nexus/content/repositories/cura-releases/ca/uhn/hapi/fhir/. 
+* Make sure that hapi-fhir(root)/pom.xml contains:
+		<repository>
+			<id>nexus</id>
+			<url>http://nexus/content/repositories/CURA_3RD_PARTY/</url>
+		</repository>
+in <distributionManagement> tag
+* Run mvn install
+* Run mvn deploy Upload build artifacts to http://nexus/content/repositories/CURA_3RD_PARTY/)
+* Create a new tagfor released version
